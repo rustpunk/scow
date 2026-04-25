@@ -1,0 +1,17 @@
+[package]
+name = "scow"
+version = "0.1.0-alpha"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+authors = ["Scow Contributors"]
+description = "Object storage CLI for S3, R2, GCS, and MinIO. Part of the rustpunk portfolio."
+repository = "https://github.com/rustpunk/scow"
+homepage = "https://github.com/rustpunk/scow"
+readme = "README.md"
+keywords = ["object-storage", "s3", "cli", "rustpunk"]
+categories = ["command-line-utilities"]
+
+[lib]
+path = "src/lib.rs"
+
+[workspace]
